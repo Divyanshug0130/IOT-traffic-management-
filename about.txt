@@ -1,0 +1,10 @@
+Developed a real-time vehicle detection system using YOLOv8 and OpenCV to analyze traffic footage and count vehicles per frame from a video source.
+
+Implemented object detection logic to classify and count specific vehicle classes (cars, bikes, buses, trucks) from the COCO dataset with confidence filtering.
+
+Optimized frame-by-frame vehicle tracking and annotated video outputs with live count overlays, enhancing clarity for monitoring applications.
+
+Built a complete computer vision pipeline including model inference, object filtering, visual annotations, and dynamic result display using Python.
+
+
+Tech Stack: Python, YOLOv8, OpenCV, COCO Dataset, Computer Vision
